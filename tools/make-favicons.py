@@ -56,6 +56,7 @@ TOOLS = [
     ('mangatari-event-hub',         '催', '制作', 'イベント管理'),
     ('mangatari-goods-anken',       'グ', '制作', '【グッズ】案件管理'),
     ('mangatari-idol-event',        '演', '制作', 'アイドルイベント管理'),
+    ('mangatari-author-hub',        '家', '制作', '作家ハブ'),
 
     ('mangatari_accounting',        '会', '会計', '作品別 管理会計'),
     ('mangatari-zensha-accounting', '全', '会計', '全社 管理会計（PL）'),
