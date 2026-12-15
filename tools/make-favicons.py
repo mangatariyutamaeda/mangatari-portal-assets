@@ -74,6 +74,7 @@ TOOLS = [
     ('FocusCraft',                  'F',  '人事', 'タスク・予実管理'),
     ('mangatari-legal-hub',         '法', '人事', '法務・総務ハブ'),
     ('zensha-shukai',               '集', '人事', '全社集会'),
+    ('mangatari-community',         'コ', '人事', 'コミュニティ管理'),
 
     ('genko-size-checker',          '原', 'その他', '原稿サイズチェッカー'),
     ('gappon-checker',              '台', 'その他', '合本版 台割チェック'),
