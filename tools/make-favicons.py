@@ -87,6 +87,7 @@ TOOLS = [
     ('get_rank',                    'ラ', 'その他', '電子書店ランキング'),
     ('mangatari-tweet-gen',         'X',  'その他', 'X ツイート文面'),
     ('manga-b2b-archive',           'B',  'その他', 'マンガ業界B2Bアーカイブ'),
+    ('video-digest',                '動', 'その他', '動画のまとめ'),
     ('slack-stale-alert',           '放', 'その他', 'Slack放置検知'),
     ('mangatari-ci-monitor',        '監', 'その他', 'CI・監視（定期実行の見張り）'),
     ('mangatari-dev-hub',           '開', 'その他', '開発ハブ（開発状況・PC と Claude・決まり）'),
